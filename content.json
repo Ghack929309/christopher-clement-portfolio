@@ -1,0 +1,251 @@
+{
+  "site": {
+    "lang": "en",
+    "title": "Christopher Clement — AI Strategy & Cyber-Diplomacy",
+    "description": "International Relations analyst and AI Tech Co-Founder specializing in Cyber-Diplomacy and Geopolitical Risk.",
+    "brand": "Christopher Clement",
+    "email": "clementchris9293@gmail.com",
+    "copyright": "© 2026 Christopher Clement"
+  },
+
+  "theme": {
+    "bg": "#f3f2f2",
+    "surface": "#eae9e9",
+    "text": "#201e1d",
+    "accent": "#ec3013",
+    "accentRamp": {
+      "100": "#fff2ef",
+      "200": "#ffe0d9",
+      "400": "#ff9783",
+      "600": "#dd2b0f",
+      "700": "#ae1800",
+      "800": "#7c1405"
+    },
+    "accent2": "#e15b47",
+    "heroBg": "#14100f",
+    "fontHeading": "\"Archivo\", system-ui, sans-serif",
+    "fontBody": "\"Archivo\", system-ui, sans-serif",
+    "maxWidth": "1240px",
+    "radius": "0px"
+  },
+
+  "nav": [
+    { "id": "home",     "label": "Home" },
+    { "id": "research", "label": "Research & Policy" },
+    { "id": "ventures", "label": "AI Ventures" },
+    { "id": "contact",  "label": "Contact & CV" }
+  ],
+
+  "ventures": [
+    {
+      "id": "contadorpro",
+      "name": "ContadorPro",
+      "category": "SAAS VENTURE",
+      "url": "https://contadorpro.cl/",
+      "status": "live",
+      "description": "Payroll, accounting and HR platform for accountants in Chile: payslips with Previred and LRE files, SII purchase–sales ledger, automatic journal entries and F29 — in a spreadsheet-like interface."
+    },
+    {
+      "id": "skizzit",
+      "name": "Skizzit",
+      "category": "SAAS VENTURE",
+      "url": "https://skizzit.com/",
+      "status": "live",
+      "description": "All-in-one platform for taking a business online — landing-page builder, paid private community, course publishing, Stripe-backed bookings and built-in video conferencing."
+    },
+    {
+      "id": "datasavvy",
+      "name": "DataSavvy.Chat",
+      "category": "AI VENTURE",
+      "url": "https://datasavvy.chat/en",
+      "status": "live",
+      "description": "Custom ChatGPT for business: an assistant trained on a company’s own documents and knowledge base, handling 24/7 multilingual support, lead generation and insight from its data."
+    },
+    {
+      "id": "marketyai",
+      "name": "Markety AI",
+      "category": "AI VENTURE",
+      "url": "https://marketyai.com/",
+      "status": "live",
+      "description": "AI social-media marketer: it generates ad creatives and post captions from a brand profile, translates and resizes them for each platform, then schedules and auto-publishes across connected channels."
+    },
+    {
+      "id": "docsavvy",
+      "name": "DocSavvy",
+      "category": "SAAS VENTURE",
+      "url": null,
+      "status": "in-development",
+      "statusLabel": "In development",
+      "description": "AI-powered personal document management: upload or scan any document and the platform reads it, extracts the text, classifies it, generates summaries and tags, and makes the whole archive searchable in natural language."
+    }
+  ],
+
+  "pages": {
+    "home": {
+      "hero": {
+        "title": "Christopher Clement",
+        "tagline": ["AI Strategy Consultant", "Cyber-Diplomacy Expert", "Geopolitical Risk Analyst"],
+        "body": "International Relations analyst and AI Tech Co-Founder specializing in Cyber-Diplomacy and Geopolitical Risk. I orchestrate international engineering teams to build advanced AI systems while delivering high-level strategic insights on global cyber-threats and technology policy. Trilingual in English, Russian, and French, I bridge the gap between state-level governance and deep tech innovation.",
+        "cta": { "label": "Start a conversation →", "href": "#contact" },
+        "image": {
+          "src": "assets/img/cairo-panel.jpg",
+          "alt": "Christopher Clement at the Arab Security Conference, Cairo",
+          "position": "52% 24%"
+        }
+      },
+      "intro": {
+        "eyebrow": "AI VENTURES & Technology Governance Introductory",
+        "body": "As an entrepreneurial strategist, I co-found and direct international AI-driven SaaS platforms. My role focuses entirely on technology governance, strict GRC (Governance, Risk, and Compliance) frameworks, and leading cross-functional teams of engineers to deploy secure machine learning models into global markets."
+      }
+    },
+
+    "research": {
+      "head": {
+        "eyebrow": "Research & Policy",
+        "title": "Geopolitical Research & Strategic Briefings",
+        "body": "An overview of peer-reviewed academic publications and international speaking engagements examining asymmetric border security, state-sponsored cyber risks, and global technology policy."
+      },
+      "publications": {
+        "section": "Section A",
+        "title": "Peer-reviewed publications",
+        "body": "Published research, listed with its strategic value — what the argument transposes to outside its original regional case.",
+        "items": [
+          {
+            "title": "The Relations Between Haiti and the Dominican Republic: Asymmetric Bilateral Borders and Strategic Conflict Resolution",
+            "body": "Modern security challenges require a deep synthesis of territorial geopolitics and digital innovation. This research and the international briefings around it address the core drivers of global risk: asymmetric border friction, superpower competition, and the strategic deployment of institutional soft power. Written to serve global decision-makers, it provides actionable intelligence frameworks — translating complex state-level dynamics into strategic consulting insight, and offering critical paradigms for national security, corporate governance and technology risk mitigation in interconnected markets.",
+            "valueLabel": "Strategic value —",
+            "value": "Evaluates border dynamics and resource-driven diplomatic friction frameworks, transposable to regional security contexts worldwide.",
+            "pdf": { "label": "Read full paper (PDF) →", "href": "assets/docs/haiti-dominican-republic-borders.pdf" },
+            "pdfNote": "Opens in a new tab · published in Russian · see page 278",
+            "tags": [
+              { "label": "Border security",    "style": "outline" },
+              { "label": "Conflict resolution", "style": "outline" },
+              { "label": "Peer-reviewed",       "style": "accent" }
+            ]
+          }
+        ]
+      },
+      "speaking": {
+        "section": "Section B",
+        "title": "Speaking engagements",
+        "body": "Operational briefings and executive advisory delivered to defence panels, ministries and technology leadership.",
+        "feature": {
+          "eyebrow": "Guest Analyst & Keynote Speaker",
+          "title": "Arab Security Conference",
+          "location": "Cairo, Egypt",
+          "body": [
+            "Delivered high-level operational briefings on transnational cyber-crime trends and state-sponsored digital threats to international defence panels — mapping how criminal infrastructure, proxy actors and state tasking overlap in a single incident chain.",
+            "Advised technology executives on aligning advanced automation with national digital sovereignty and changing regulatory GRC frameworks, translating compliance obligations into engineering requirements their teams could actually ship against."
+          ],
+          "image": {
+            "src": "assets/img/cairo-panel.jpg",
+            "alt": "Christopher Clement seated at an Arab Security Conference 2025 defence panel, Cairo",
+            "position": "50% 24%"
+          }
+        },
+        "gallery": [
+          {
+            "src": "assets/img/cairo-arch.jpg",
+            "alt": "Christopher Clement at the Arab Security Conference entrance arch, Cairo",
+            "position": "50% 52%",
+            "captionLead": "Arab Security Conference, Cairo.",
+            "caption": "Ninth edition, September 2025 — “The AI Edge in Cyber Defense”."
+          },
+          {
+            "src": "assets/img/svs-egypt.jpg",
+            "alt": "Christopher Clement at the SVS Egypt 2025 summit",
+            "position": "50% 48%",
+            "captionLead": "SVS Egypt 2025.",
+            "caption": "Executive discussions on automation, digital sovereignty and the moving GRC perimeter."
+          }
+        ]
+      }
+    },
+
+    "ventures": {
+      "head": {
+        "eyebrow": "AI Ventures",
+        "title": "AI Ventures & Technology Governance",
+        "body": "As an entrepreneurial strategist, I co-found and direct international AI-driven SaaS platforms. My role focuses entirely on technology governance, strict GRC (Governance, Risk, and Compliance) frameworks, and leading cross-functional teams of engineers to deploy secure machine learning models into global markets."
+      },
+      "eyebrow": "AI ventures"
+    },
+
+    "contact": {
+      "head": {
+        "eyebrow": "Contact & CV",
+        "title": "Global Engagement & Operations",
+        "body": "Academic and strategic leadership experience spanning Haiti, Russia, Canada and Egypt. Enquiries about advisory mandates, research collaboration, speaking or press are welcome — replies usually within two working days, Moscow time.",
+        "cta": {
+          "label": "Download Professional Dossier ↓",
+          "href": "assets/docs/christopher-clement-resume.pdf",
+          "download": "Christopher-Clement-Resume.pdf"
+        }
+      },
+      "languages": {
+        "title": "The trilingual matrix",
+        "body": "Source documents, delegations and engineering teams handled directly — no layer of translation between the analysis and the material it rests on.",
+        "items": [
+          { "name": "French",         "level": "Native",                             "value": 100 },
+          { "name": "Haitian Creole", "level": "Native",                             "value": 100 },
+          { "name": "English",        "level": "C2 · Corporate / academic proficiency", "value": 96 },
+          { "name": "Russian",        "level": "C2 · Fluent / research proficiency",  "value": 96 },
+          { "name": "Spanish",        "level": "B1 · Working",                       "value": 50 }
+        ]
+      },
+      "getInTouch": {
+        "title": "Get in touch",
+        "headline": "Write directly — every enquiry is read personally.",
+        "body": "Advisory mandates, research collaboration, speaking invitations and press. Include the organisation and a few lines of context, and a reply usually follows within two working days, Moscow time.",
+        "buttons": [
+          {
+            "label": "Email an enquiry →",
+            "href": "mailto:clementchris9293@gmail.com?subject=Advisory%20enquiry&body=Name%3A%20%0AOrganisation%3A%20%0A%0AContext%3A%20",
+            "style": "accent"
+          },
+          {
+            "label": "Speaking invitation →",
+            "href": "mailto:clementchris9293@gmail.com?subject=Speaking%20invitation&body=Event%3A%20%0ADate%20and%20city%3A%20%0AAudience%3A%20",
+            "style": "outline"
+          }
+        ],
+        "addressLabel": "Direct address"
+      },
+      "dossier": {
+        "title": "Dossier",
+        "body": "The full résumé — education, publications, languages and engagements — as a PDF.",
+        "download": {
+          "label": "Download Professional Dossier",
+          "href": "assets/docs/christopher-clement-resume.pdf",
+          "download": "Christopher-Clement-Resume.pdf"
+        },
+        "viewLink": { "label": "Or view it in the browser →", "href": "assets/docs/christopher-clement-resume.pdf" },
+        "linksTitle": "Elsewhere",
+        "links": [
+          {
+            "label": "LinkedIn",
+            "action": "Open profile →",
+            "href": "https://www.linkedin.com/in/christopher-clement-478222222/"
+          }
+        ]
+      }
+    }
+  },
+
+  "footer": {
+    "columns": [
+      {
+        "type": "nav",
+        "title": "Pages",
+        "extra": [
+          {
+            "label": "Download Professional Dossier",
+            "href": "assets/docs/christopher-clement-resume.pdf",
+            "download": "Christopher-Clement-Resume.pdf",
+            "accent": true
+          }
+        ]
+      }
+    ]
+  }
+}
